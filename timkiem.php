@@ -41,7 +41,7 @@ if (!$link) {
             text-align: center;
         }
         .checkboxes {
-    text-align: centert;
+    text-align: center;
     width: 50%;
     margin: 0 auto;
 }
